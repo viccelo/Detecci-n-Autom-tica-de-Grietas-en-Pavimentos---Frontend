@@ -1,0 +1,75 @@
+.analysis-container {
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px 20px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+.upload-card,
+.result-card {
+  max-width: 520px;
+  margin: 0 auto 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.upload-card h3,
+.result-card h2 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+input[type="file"] {
+  margin-bottom: 15px;
+}
+
+.preview-img {
+  width: 100%;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.analyze-btn,
+.reset-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.analyze-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.analyze-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.reset-btn {
+  background-color: #374151;
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color: #1f2937;
+}
+
+.error-text {
+  color: #dc2626;
+  margin-top: 10px;
+  font-weight: 500;
+}

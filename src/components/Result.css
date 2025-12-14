@@ -1,0 +1,27 @@
+.result-container {
+  padding: 2rem;
+  background: #0D1117;
+  min-height: 100vh;
+  text-align: center;
+  color: #E6EDF3;
+}
+
+.result-title {
+  color: #58A6FF;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.result-card {
+  background: #161B22;
+  border: 1px solid #30363D;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 420px;
+  margin: 1rem auto;
+}
+
+.result-card span {
+  color: #58A6FF;
+  font-weight: bold;
+}
